@@ -1,7 +1,7 @@
 {
     "name": "withered-thunder-2627",
-    "installCommand": "pnpm install",
-    "buildCommand": "pnpm run build",
+    "installCommand": "npm install",
+    "buildCommand": "npm run build",
     "assets": {
         "directory": ".next"
     }
